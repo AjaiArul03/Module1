@@ -19,3 +19,4 @@ a
 ```
 
 ## Result
+Thus, the Python program to print the character literals 'T' and 'a' was written, executed, and verified successfully.
